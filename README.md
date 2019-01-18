@@ -1,4 +1,4 @@
-= Cataloging PhD Crush board movement =
+# Cataloging PhD Crush board movement 
 
 ODU WS-DL students progress along the PhD Crush board. Progress is often tweeted. Tweets are hard to search and movement on the board is difficult to pictortially document student progress. MLN often takes pics 
 of movement and tweets them. This is a catalog of them with associated photos for posterity and the inevitable inaccessibility of the tweets and images.
@@ -11,13 +11,15 @@ of movement and tweets them. This is a catalog of them with associated photos fo
 
 * Hany
 ** Candidacy: https://twitter.com/phonedude_mln/status/519922464282140672
+
 * Mohamed Aturban
 ** April 20, 2014 by MLN
 
 * Ahmed AlSum
 ** May 9, 2014 (Cloud) tweet by MLN
-** 
-Louis Aug 21, 2014 breadth
+
+Louis 
+*Aug 21, 2014 breadth
 
 Chuck 
 * Cloud MLN: Aug 20, 2014
