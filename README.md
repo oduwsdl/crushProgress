@@ -6,6 +6,8 @@ of movement and tweets them. This is a catalog of them with associated photos fo
 * Alex
 ** Breadth: https://twitter.com/machawk1/status/691781425117425664 (January 25, 2016)
 
+* John
+** MS: https://twitter.com/phonedude_mln/status/984525126476550145 (April 12, 2018)
 
 * Hany
 ** Candidacy: https://twitter.com/phonedude_mln/status/519922464282140672
