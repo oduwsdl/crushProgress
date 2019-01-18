@@ -1,7 +1,7 @@
-Catalogging PhD Crush board movement
+= Cataloging PhD Crush board movement =
 
-Tweets are hard to search and movement on the ODU WS-DL PhD Crush board is difficult to catalog student progress. MLN often takes pics 
-of movement and tweets them. This is a catalog of them with associated photos for posterity and the inevitable inaccessibility of this content.
+ODU WS-DL students progress along the PhD Crush board. Progress is often tweeted. Tweets are hard to search and movement on the board is difficult to pictortially document student progress. MLN often takes pics 
+of movement and tweets them. This is a catalog of them with associated photos for posterity and the inevitable inaccessibility of the tweets and images.
 
 * Alex
 ** Breadth: https://twitter.com/machawk1/status/691781425117425664 (January 25, 2016)
