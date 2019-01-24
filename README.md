@@ -3,6 +3,8 @@
 ODU WS-DL students progress along the PhD Crush board. Progress is often tweeted. Tweets are hard to search and movement on the board is difficult to pictortially document student progress. MLN often takes pics 
 of movement and tweets them. This is a catalog of them with associated photos for posterity and the inevitable inaccessibility of the tweets and images.
 
+Images shall have a height of 100 pixels. Row sorting is based on recency of respective update, i.e., a row bubbles up to the first position when progress is made and can be documented.
+
 | WS-DLer | Progress Photos/Source Linkage (tweet unless noted) |
 :-------------------------:|:-------------------------:
  Alexander Nwala | <a href="https://twitter.com/phonedude_mln/status/691731008077570049">Breadth<br /><img src="alex_breadth.jpg" height="100"><br />January 25, 2016</a>
