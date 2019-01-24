@@ -3,30 +3,15 @@
 ODU WS-DL students progress along the PhD Crush board. Progress is often tweeted. Tweets are hard to search and movement on the board is difficult to pictortially document student progress. MLN often takes pics 
 of movement and tweets them. This is a catalog of them with associated photos for posterity and the inevitable inaccessibility of the tweets and images.
 
-* Alex
-** Breadth: https://twitter.com/machawk1/status/691781425117425664 (January 25, 2016)
-
-* John
-** MS: https://twitter.com/phonedude_mln/status/984525126476550145 (April 12, 2018)
-
-* Hany
-** Candidacy: https://twitter.com/phonedude_mln/status/519922464282140672
-
-* Mohamed Aturban
-** April 20, 2014 by MLN
-
-* Ahmed AlSum
-** May 9, 2014 (Cloud) tweet by MLN
-
-Louis 
-*Aug 21, 2014 breadth
-
-Chuck 
-* Cloud MLN: Aug 20, 2014
-
-* Lulwah
-** Candidacy, MLN: April 26, 2018
-
-
-Yasmin
-* Denfense: MLN June 16, 2016
+| WS-DLer | Progress Photos |
+:-------------------------:|:-------------------------:
+ Alexander Nwala | <a href="https://twitter.com/phonedude_mln/status/691731008077570049">Breadth<br /><img src="alex_breadth.jpg" width="100"><br />January 25, 2016</a>
+ John Berlin | <a href="https://twitter.com/phonedude_mln/status/984525126476550145">MS<br /><img src="john_ms.jpg" width="100"><br />April 12, 2018</a>
+  Hany SalahEldeen | <a href="https://twitter.com/phonedude_mln/status/519922464282140672">Candidacy<br /><img src="hany_candidacy.jpg" width="100"><br />October 8, 2014</a>
+ Mohamed Aturban | <a href="https://twitter.com/phonedude_mln/status/458008711718780928">Breadth<br /><img src="mohamed_breadth.jpg" width="100"><br />April 20, 2014</a>
+ Ahmed AlSum | <a href="https://twitter.com/phonedude_mln/status/464843331433160704">Graduate<br /><img src="ahmed_alumni.jpg" width="100"><br />May 9, 2014</a>
+ Louis Nguyen | <a href="https://twitter.com/phonedude_mln/status/502560647927042051">Breadth<br /><img src="louis_breadth.jpg"  width="100"><br />August 21, 2014</a>
+ Chuck Cartledge | <a href="https://twitter.com/phonedude_mln/status/502187243633917952">Graduate<br /><img src="chuck_cloud.jpg"  width="100"><br />August 20, 2014</a>
+ Lulwah Alkwai | <a href="https://twitter.com/phonedude_mln/status/793135753525997569">Researchability<br /><img src="lulwah_researchability.jpg" width="100"><br />October 31, 2016</a> <a href="https://twitter.com/phonedude_mln/status/989581408824975360"><img src="lulwah_candidacy.jpg"  width="100"><br />April 26, 2018</a>
+ Yasmin AlNoamany | <a href="https://twitter.com/phonedude_mln/status/743514682451984388">Defense<br /><img src="yasmin_defense.jpg" width="100"><br />June 16, 2016</a>
+ 
