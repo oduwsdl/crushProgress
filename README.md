@@ -19,7 +19,7 @@ John Berlin | <a href="https://twitter.com/phonedude_mln/status/9845251264765501
  Louis Nguyen | <a href="https://twitter.com/phonedude_mln/status/502560647927042051">Breadth<br /><img src="louis_breadth.jpg"  height="100"><br />August 21, 2014</a>
  Chuck Cartledge | 
  <table cellpadding="0" cellspacing="0"><tr><td><a href="
-  https://www.flickr.com/photos/124419986@N07/14452466074/in/album-72157645284104413/">Defense<br /><img src="chuck_defense.jpg"><br />May 30, 2014</a></td><td><a href="https://twitter.com/phonedude_mln/status/502187243633917952">Graduate<br /><img src="chuck_cloud.jpg"  height="100"><br />August 20, 2014</a></td></tr></table>
+  https://www.flickr.com/photos/124419986@N07/14452466074/in/album-72157645284104413/">Defense<br /><img src="chuck_defense.jpg" width="100"><br />May 30, 2014</a></td><td><a href="https://twitter.com/phonedude_mln/status/502187243633917952">Graduate<br /><img src="chuck_cloud.jpg"  height="100"><br />August 20, 2014</a></td></tr></table>
 Ahmed AlSum | <a href="https://twitter.com/phonedude_mln/status/464843331433160704">Graduate<br /><img src="ahmed_alumni.jpg" height="100"><br />May 9, 2014</a>
  Mohamed Aturban | <a href="https://twitter.com/phonedude_mln/status/458008711718780928">Breadth<br /><img src="mohamed_breadth.jpg" height="100"><br />April 20, 2014</a>
 
