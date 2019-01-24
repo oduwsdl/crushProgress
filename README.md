@@ -3,11 +3,11 @@
 ODU WS-DL students progress along the PhD Crush board. Progress is often tweeted. Tweets are hard to search and movement on the board is difficult to pictortially document student progress. MLN often takes pics 
 of movement and tweets them. This is a catalog of them with associated photos for posterity and the inevitable inaccessibility of the tweets and images.
 
-| WS-DLer | Progress Photos/Source Linkage |
+| WS-DLer | Progress Photos/Source Linkage (tweet unless noted) |
 :-------------------------:|:-------------------------:
  Alexander Nwala | <a href="https://twitter.com/phonedude_mln/status/691731008077570049">Breadth<br /><img src="alex_breadth.jpg" height="100"><br />January 25, 2016</a>
  John Berlin | <a href="https://twitter.com/phonedude_mln/status/984525126476550145">MS<br /><img src="john_ms.jpg" height="100"><summary>April 12, 2018</summary></a>
-  Hany SalahEldeen |  <table cellpadding="0" cellspacing="0"><tr><td><a href="https://twitter.com/phonedude_mln/status/519922464282140672">Candidacy<br /><img src="hany_candidacy.jpg" height="100"><br />October 8, 2014</a></td><td>Defense<br /><img src="hany_defense.jpg" height="100"><br />May 5, 2015</td></tr></table>
+  Hany SalahEldeen |  <table cellpadding="0" cellspacing="0"><tr><td><a href="https://twitter.com/phonedude_mln/status/519922464282140672">Candidacy<br /><img src="hany_candidacy.jpg" height="100"><br />October 8, 2014</a></td><td><a href="http://ws-dl.blogspot.com/2015/05/2015-05-29-call-me-dr-salaheldeen.html">Defense<br /><img src="hany_defense.jpg" height="100"><br />May 5, 2015</a> (blog)</td></tr></table>
  Mohamed Aturban | <a href="https://twitter.com/phonedude_mln/status/458008711718780928">Breadth<br /><img src="mohamed_breadth.jpg" height="100"><br />April 20, 2014</a>
  Ahmed AlSum | <a href="https://twitter.com/phonedude_mln/status/464843331433160704">Graduate<br /><img src="ahmed_alumni.jpg" height="100"><br />May 9, 2014</a>
  Louis Nguyen | <a href="https://twitter.com/phonedude_mln/status/502560647927042051">Breadth<br /><img src="louis_breadth.jpg"  height="100"><br />August 21, 2014</a>
