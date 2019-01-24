@@ -6,12 +6,12 @@ of movement and tweets them. This is a catalog of them with associated photos fo
 | WS-DLer | Progress Photos |
 :-------------------------:|:-------------------------:
  Alexander Nwala | <a href="https://twitter.com/phonedude_mln/status/691731008077570049">Breadth<br /><img src="alex_breadth.jpg" width="100"><br />January 25, 2016</a>
- John Berlin | <a href="https://twitter.com/phonedude_mln/status/984525126476550145">MS<br /><img src="john_ms.jpg" width="100"><br />April 12, 2018</a>
+ John Berlin | <a href="https://twitter.com/phonedude_mln/status/984525126476550145">MS<br /><img src="john_ms.jpg" width="100"><summary>April 12, 2018</summary></a>
   Hany SalahEldeen | <a href="https://twitter.com/phonedude_mln/status/519922464282140672">Candidacy<br /><img src="hany_candidacy.jpg" width="100"><br />October 8, 2014</a>
  Mohamed Aturban | <a href="https://twitter.com/phonedude_mln/status/458008711718780928">Breadth<br /><img src="mohamed_breadth.jpg" width="100"><br />April 20, 2014</a>
  Ahmed AlSum | <a href="https://twitter.com/phonedude_mln/status/464843331433160704">Graduate<br /><img src="ahmed_alumni.jpg" width="100"><br />May 9, 2014</a>
  Louis Nguyen | <a href="https://twitter.com/phonedude_mln/status/502560647927042051">Breadth<br /><img src="louis_breadth.jpg"  width="100"><br />August 21, 2014</a>
  Chuck Cartledge | <a href="https://twitter.com/phonedude_mln/status/502187243633917952">Graduate<br /><img src="chuck_cloud.jpg"  width="100"><br />August 20, 2014</a>
- Lulwah Alkwai | <a href="https://twitter.com/phonedude_mln/status/793135753525997569">Researchability<br /><img src="lulwah_researchability.jpg" width="100"><br />October 31, 2016</a> <a href="https://twitter.com/phonedude_mln/status/989581408824975360"><img src="lulwah_candidacy.jpg"  width="100"><br />April 26, 2018</a>
+ Lulwah Alkwai | <table cellpadding="0" cellspacing="0" style="border: 0; text-align: center;"><tr><td><a href="https://twitter.com/phonedude_mln/status/793135753525997569">Researchability<br /><img src="lulwah_researchability.jpg" width="100"><summary>October 31, 2016</summary></a></td><td><a href="https://twitter.com/phonedude_mln/status/989581408824975360">Candidacy<br /><img src="lulwah_candidacy.jpg"  width="100"><br />April 26, 2018</a></td></tr></table>
  Yasmin AlNoamany | <a href="https://twitter.com/phonedude_mln/status/743514682451984388">Defense<br /><img src="yasmin_defense.jpg" width="100"><br />June 16, 2016</a>
  
