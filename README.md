@@ -1,6 +1,6 @@
 # Cataloging PhD Crush board movement 
 
-ODU WS-DL students progress along the PhD Crush board. Progress is often tweeted. Tweets are hard to search and movement on the board is difficult to pictortially document student progress. MLN often takes pics 
+ODU WS-DL students' progress along the PhD Crush board. Progress is often tweeted. Tweets are hard to search and movement on the board is difficult to pictorially document student progress. MLN often takes pics 
 of movement and tweets them. This is a catalog of them with associated photos for posterity and the inevitable inaccessibility of the tweets and images.
 
 Images shall have a height of 100 pixels. Row sorting is based on recency of respective update, i.e., a row bubbles up to the first position when progress is made and can be documented.
