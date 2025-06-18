@@ -7,7 +7,7 @@ Images shall have a height of 100 pixels. Row sorting is based on recency of res
 
 | WS-DLer | Progress Photos/Source Linkage (tweet unless noted) |
 :-------------------------:|:-------------------------:
-Lesley Frew | <table cellpadding="0" cellspacing="0"><tr><td><a href="https://x.com/lesley_elis/status/1841513455230321033">MS thesis (blogpost)<br /><img src="lesley_ms.jpg" height="100"><summary>July 29, 2024</summary></a></td></tr></table>
+Lesley Frew | <table cellpadding="0" cellspacing="0"><tr><td><a href="https://x.com/lesley_elis/status/1841513455230321033">MS thesis (blogpost)<br /><img src="lesley_ms.jpg" height="100"><summary>July 29, 2024</summary></a></td><td>Candidacy<br /><img src="lesley_candidacy.jpg" height="100"><summary>June 17, 2025</summary></td></tr></table>
 Gavindya Jayawadena | <table cellpadding="0" cellspacing="0"><tr><td><a href="https://twitter.com/OpenMaze/status/1652026013126377472">Candidacy<br /><img src="gavindya_candidacy.jpg" height="100"><summary>April 28, 2023</summary></a></td><td><a href="XXX">Defense<br /><img src="gavindya_defense.jpeg" height="100"><br />July 10, 2024</a></td></tr></table>
 Yasith Jayawardana | <table cellpadding="0" cellspacing="0"><tr><td><a href="https://twitter.com/OpenMaze/status/1652026013126377472">Candidacy<br /><img src="yasith_candidacy.jpg" height="100"><summary>April 28, 2023</summary></a></td><td><a href="XXX">Defense<br /><img src="yasith_defense.jpeg" height="100"><br />July 9, 2024</a></td></tr></table>
 Bathsheba Farrow | Defense<br /><img src="bathsheba_defense.jpg" height="100"><summary>June 28, 2024</summary></a>
