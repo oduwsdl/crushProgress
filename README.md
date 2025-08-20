@@ -1,11 +1,11 @@
 # Cataloging PhD Crush board movement 
 
-ODU WS-DL students' progress along the PhD Crush board. Progress is often tweeted. Tweets are hard to search and movement on the board is difficult to pictorially document student progress. MLN often takes pics 
-of movement and tweets them. This is a catalog of them with associated photos for posterity and the inevitable inaccessibility of the tweets and images.
+ODU WS-DL students' progress along the PhD Crush board. Progress is often posted to Twitter/X. Tweets/posts are hard to search and movement on the board is difficult to pictorially document student progress. MLN often takes pics 
+of movement and tweets them. This is a catalog of them with associated photos for posterity and the inevitable inaccessibility of the tweets/posts and images.
 
 Images shall have a height of 100 pixels. Row sorting is based on recency of respective update, i.e., a row bubbles up to the first position when progress is made and can be documented.
 
-| WS-DLer | Progress Photos/Source Linkage (tweet unless noted) |
+| WS-DLer | Progress Photos/Source Linkage (tweet/post unless noted) |
 :-------------------------:|:-------------------------:
 Jhon Botello | <table cellpadding="0" cellspacing="0"><tr><td><a href="https://www.linkedin.com/posts/michele-weigle-559b052_congratulations-to-my-phd-student-jhon-activity-7361116076362850304-iHRd?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAAAsDX8BzJNzuS1qym58HBbgt4vOFRPWiuU">Candidacy (LinkedIn)<br /><img src="jhon_candidacy.jpg" height="100"><summary>August 13, 2025</summary></a></td></tr></table>
 Gavindya Jayawadena | <table cellpadding="0" cellspacing="0"><tr><td><a href="https://twitter.com/OpenMaze/status/1652026013126377472">Candidacy<br /><img src="gavindya_candidacy.jpg" height="100"><summary>April 28, 2023</summary></a></td><td><a href="XXX">Defense<br /><img src="gavindya_defense.jpeg" height="100"><br />July 10, 2024</a></td></tr></table>
